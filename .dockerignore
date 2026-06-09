@@ -1,0 +1,7 @@
+target
+.git
+.idea
+.env
+application-secrets.yml
+*.iml
+.DS_Store

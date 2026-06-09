@@ -1,0 +1,11 @@
+services:
+  llm-evaluator:
+    build:
+      context: .
+    image: llm-evaluator:local
+    ports:
+      - "8080:8080"
+    environment:
+      LLM_OPEN_AI_API_KEY: ${OPEN_AI_API_KEY}
+      LLM_LLAMA_API_KEY: ${LLAMA_API_KEY}
+    restart: unless-stopped

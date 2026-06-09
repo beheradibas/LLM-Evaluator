@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: llm-evaluator
+  config:
+    import: optional:file:./application-secrets.yml
+
+llm:
+  open-ai:
+    base-url: https://inference.do-ai.run
+    model: openai-gpt-oss-120b
+    max-tokens: 100
+  llama:
+    base-url: https://inference.do-ai.run
+    model: llama3.3-70b-instruct
+    max-tokens: 100
+  match-threshold: 0.90
+  queue-capacity: 1000
